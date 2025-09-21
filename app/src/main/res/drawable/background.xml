@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Bottom border layer -->
+    <item android:top="95dp"> <!-- Pushes the bottom layer down -->
+        <shape>
+            <size android:height="4dp" />
+            <solid android:color="#33000000" /> <!-- Shadow-like bottom border -->
+        </shape>
+    </item>
+
+    <!-- Transparent background layer -->
+    <item>
+        <shape>
+            <solid android:color="@android:color/transparent" />
+        </shape>
+    </item>
+
+</layer-list>
