@@ -62,14 +62,8 @@ public class myAdapter extends BaseAdapter {
         Glide.with(context)
                 .load(dataLists.img_link) // img_link should be a String URL
                 .into(img);
-
-
         titel.setText(dataLists.titel);
         dec.setText(dataLists.dec);
-
-
-
-
         return view;
     }
 }

@@ -51,15 +51,11 @@ public class Details_activity extends AppCompatActivity {
         playIcon = getDrawable(R.drawable.play);
         pauseIcon = getDrawable(R.drawable.ic_pause);
 
-        // Get data from intent  String imageUrl = getIntent().getStringExtra("image_url");       String description = getIntent().getStringExtra("description");
 
 
         // Set description text
         deccription.setText(DEC);
         if (IMAGE !=null) mainImage.setImageBitmap(IMAGE);
-
-        // Load image using Glide Glide.with(this).load(IMAGE).into(mainImage);
-
 
         // Initialize TextToSpeech
         tts = new TextToSpeech(this, status -> {
