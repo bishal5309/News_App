@@ -9,5 +9,4 @@ public class DataList {
         this.titel = titel;
         this.dec = dec;
     }
-
 }

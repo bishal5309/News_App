@@ -1,16 +1,9 @@
 package com.example.news_app;
 
-import static androidx.core.content.ContextCompat.startActivity;
-
-import android.app.Person;
 import android.content.Context;
-import android.content.Intent;
-import android.graphics.Bitmap;
-import android.graphics.drawable.BitmapDrawable;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
-import android.widget.AdapterView;
 import android.widget.BaseAdapter;
 import android.widget.ImageView;
 import android.widget.TextView;
@@ -58,12 +51,17 @@ public class myAdapter extends BaseAdapter {
         TextView titel = view.findViewById(R.id.titel);
         TextView dec = view.findViewById(R.id.dec);
 
+
+
         // Load image from URL using Glide
         Glide.with(context)
                 .load(dataLists.img_link) // img_link should be a String URL
                 .into(img);
+
+
         titel.setText(dataLists.titel);
         dec.setText(dataLists.dec);
+
         return view;
     }
 }

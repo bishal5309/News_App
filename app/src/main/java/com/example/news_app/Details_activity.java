@@ -13,13 +13,12 @@ import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
 
-import com.bumptech.glide.Glide;
 
 import java.util.Locale;
 
 public class Details_activity extends AppCompatActivity {
 
-    TextView deccription;
+    TextView deccription,titel;
     ImageView icon, mainImage;
     TextToSpeech tts;
     boolean isSpeaking = false;
@@ -45,6 +44,7 @@ public class Details_activity extends AppCompatActivity {
         // Initialize views
         deccription = findViewById(R.id.deccription);
         icon = findViewById(R.id.icon);
+        titel = findViewById(R.id.titel);
         mainImage = findViewById(R.id.main_image); // Make sure this ID exists in your XML
 
         // Load icons
@@ -54,8 +54,20 @@ public class Details_activity extends AppCompatActivity {
 
 
         // Set description text
+        titel.setText(TITLE);
         deccription.setText(DEC);
-        if (IMAGE !=null) mainImage.setImageBitmap(IMAGE);
+
+        if (IMAGE !=null){
+            mainImage.setImageBitmap(IMAGE);
+        }
+
+
+
+
+
+
+
+
 
         // Initialize TextToSpeech
         tts = new TextToSpeech(this, status -> {

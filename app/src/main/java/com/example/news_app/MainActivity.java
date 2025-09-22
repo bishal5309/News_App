@@ -69,10 +69,18 @@ public class MainActivity extends AppCompatActivity {
             @Override
             public void onItemClick(AdapterView<?> adapterView, View view, int i, long l) {
                 DataList dataList1 = dataList.get(i);
+
+
+
+                Details_activity.TITLE = dataList1.titel;
                 Details_activity.DEC = dataList1.dec;
+
+
                 ImageView img = view.findViewById(R.id.img);
                 Bitmap bitmap = ((BitmapDrawable) img.getDrawable()).getBitmap();
                 Details_activity.IMAGE = bitmap;
+
+
                 Intent intent = new Intent(MainActivity.this, Details_activity.class);
                 startActivity(intent);
             }
